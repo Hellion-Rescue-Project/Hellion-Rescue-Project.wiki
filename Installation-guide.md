@@ -9,7 +9,7 @@ The link will be compatible with any Windows machine x86 or x64, but you can che
 [Download link](https://support.microsoft.com/pt-br/help/2977003/the-latest-supported-visual-c-downloads)
 Click on the version that is best for your machine architecture, the server don't run in ARM, so pick x86 or x64.
 
-3) after installing both these packages, you may copy the Server folder to anywhere you are comfortable with, the client, you need to open the Hellion
+3) After installing both these packages, you may copy the Server folder to anywhere you are comfortable with, the client, you need to open the Hellion
 installation location, you can get that from Steam Library paths.
 Once inside Hellion folder, navigate to the HELLION_Data folder.
 
