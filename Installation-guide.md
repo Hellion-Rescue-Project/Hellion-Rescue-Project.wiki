@@ -1,5 +1,5 @@
 1) **.NET Core Runtime 3.1.6**
-this is the full package link installer.
+This is the full package link installer.
 [.NET Core Runtime 3.1.6](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-aspnetcore-3.1.6-windows-hosting-bundle-installer)
 
 The link will be compatible with any Windows machine x86 or x64, but you can check out the rest of the builds in this link:
