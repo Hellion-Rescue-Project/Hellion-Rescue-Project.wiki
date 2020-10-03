@@ -24,6 +24,6 @@ Click on the version that is best for your machine architecture, the server don'
 1. Download the Server files from this [link](https://github.com/zorkind/Hellion-Rescue-Project/releases)
 1. Open the server folder and open the GameServer.ini using any text editor.
 1. Change the Name of the server if you wish and set the ports, remember that the status_port you set will create another 1 number up from that dynamically
-1. Open those doors in your router/network and firewall
-1. Run the executable as ADMINISTRATOR, this is super important, it wont work without full permissions.
+1. Open those **ports** in your **router/network** and **firewall** (only if you want others from outside your local lan to connect to your server)
+1. Run the executable as **ADMINISTRATOR**, this is super important, it wont work without full permissions.
    You can either always right click on the file and Run as Administrator, or use the Compatibility Wizard to set that permanently, it's up to you.
