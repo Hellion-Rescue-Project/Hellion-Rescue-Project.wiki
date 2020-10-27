@@ -18,7 +18,7 @@ This is the full package link installer.
 [Other download links](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 
 1. **C++ Redistributable 2017/2019**:
-[Download link](https://support.microsoft.com/pt-br/help/2977003/the-latest-supported-visual-c-downloads)
+[Download link](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
 Click on the version that is best for your machine architecture, the server don't run in ARM, so pick x86 or x64.
 
 1. Download the Server files from this [link](https://github.com/zorkind/Hellion-Rescue-Project/releases)
