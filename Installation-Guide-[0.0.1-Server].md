@@ -13,7 +13,7 @@ For the Server to be operational you need to take some steps:
 1. **[C++ Redistributable 2017/2019](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)**:
 Click on the version that is best for your machine architecture. The server doesn't run in ARM, however, so it must be x86 or x64.
 
-1. Download the Server files from [here](https://github.com/zorkind/Hellion-Rescue-Project/releases/download/0.0.1/Client_win64.zip)
+1. Download the Server files from [here](https://github.com/zorkind/Hellion-Rescue-Project/releases/download/0.0.1/Server_win64.zip)
 1. Open the server folder and open the GameServer.ini using any text editor. Change the Name of the server if you wish and set the ports. Remember that the status_port you set will create another 1 number up from that dynamically.
 
 #### This is all you need to do to run a private server. If you want others to be able to connect, you still need to complete the following steps.
