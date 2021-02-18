@@ -9,4 +9,4 @@ Once you have located this file, open it in any text editor. Then, modify the fi
 There is no limit to the amount of servers you can have listed this way.
 
 ##### An example new server. Note the comma placement.
-![An example new server. Note the comma placement.](https://cdn.discordapp.com/attachments/801691085373702154/812032786990497862/unknown.png)
+![An example new server. Note the comma placement.](https://raw.githubusercontent.com/zorkind/Hellion-Rescue-Project/master/.github/ServersData_Example.png)
