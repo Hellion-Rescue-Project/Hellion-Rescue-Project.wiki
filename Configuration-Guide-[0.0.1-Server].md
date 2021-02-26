@@ -11,7 +11,7 @@ To start, follow the below steps to open the server configuration file.
 1. Navigate to your Hellion Rescue Project server directory.
 1. Open the file named GameServer.ini in any text editor.
 
-[GameServer_Example.png to be linked]
+![](https://github.com/zorkind/Hellion-Rescue-Project/blob/master/.github/GameServer_Modified.png)
 
 
 I'll be dividing these options into two segments: Server options, and Game options. I'll be leaving out the more obvious ones, in order to keep this reasonably short.
